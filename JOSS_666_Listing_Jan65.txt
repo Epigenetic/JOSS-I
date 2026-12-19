@@ -5401,7 +5401,7 @@ X015E050     *  1 020 T  0 010 M  0,    RESET ACCUMULATOR AND JUMP
 =063E000+    = 63 130 = 63 134 = 63
 
 
-=064E000+    = 64 010 $  0              UNPACK MSG TO S FOR OUTPUT COMPISTIO
+=064E000+    = 64 010 $  0              UNPACK MSG TO S FOR OUTPUT COMPOSITIO
 =064E010          024 K  2 052 *  1       020 $  0 010 = 64
 =064E020          024 K  2 052 *  9              M        M
 =064E030     *  1 020 ---- 052 *  2     WHERE 'M' IS LOCN OF MSG
